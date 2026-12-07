@@ -1,7 +1,14 @@
+// import styled from "styled-components";
+// import Title from "../Title";
+// export const StyledTitle = styled(Title)`  
+
+//   color: ${(props) => props.color};
+
+//   `
+
 import styled from "styled-components";
-import Title from "../Title";
-export const StyledTitle = styled(Title)`  
-
-  color: ${(props) => props.color};
-
-  `
+import Title from "../Title"
+export const StyledTitle = styled(Title)`
+color: ${(props) => props.color };
+background: ${(props) => props.bac }
+`

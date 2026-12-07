@@ -1,5 +1,4 @@
 import styled from "styled-components";
-
 export const Tag = styled.span`  
  display: inline-block;
   color: #fff;
@@ -16,13 +15,16 @@ export const P = styled.p`
   width: 280px;
   font-size: 13px;
   line-height: 1.4;
-  color: #aaa;
+  /* color: #aaa; */
+  color:${(props) => props.theme.colors.primary};
   margin: 20px 0;
   `
   
 export const Image = styled.img`  
   position: absolute;
-  top: 30px;
-  right: -20px;
+  top: 1px;
+  right: -350px;
   z-index: 0;
-  `
+
+`
+  
